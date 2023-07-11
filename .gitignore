@@ -1,0 +1,11 @@
+
+# Local development files
+.env
+.env.*
+!.env.example
+*.bak
+*.log
+preview.html
+node_modules/
+.DS_Store
+Thumbs.db

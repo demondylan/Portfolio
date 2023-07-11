@@ -2,3 +2,8 @@
 .git
 .gitignore
 vendor
+.env
+.env.*
+*.bak
+*.log
+preview.html
