@@ -879,3 +879,42 @@ summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
 @media(max-width:1050px) { .wrap{width:calc(100% - 48px)} .hero{gap:32px} .additional-projects{grid-template-columns:repeat(2,minmax(0,1fr))} .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media(max-width:800px) { .hero{grid-template-columns:1fr; padding:52px 0 38px} .featured{grid-template-columns:1fr} .featured .visual{height:auto; min-height:0; aspect-ratio:16/9; border-right:0; border-bottom:1px solid var(--line)} .featured .project-body{padding:24px} .section{padding-top:58px} }
 @media(max-width:600px) { .wrap{width:calc(100% - 32px)} .hero h1{font-size:clamp(36px,9vw,48px)} .intro{font-size:17px} .focus-panel{padding:22px} .focus-panel h2{font-size:24px} .additional-projects,.skills-grid{grid-template-columns:1fr} .featured .project-body,.additional-projects .project-body{padding:20px} .proof div{padding:15px} .section-head h2{font-size:30px} .gallery-hint{font-size:11px} }
+/* Mobile project image fix */
+@media (max-width: 800px) {
+    .project.featured {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .project.featured .visual,
+    .additional-projects .visual {
+        display: block;
+        position: relative;
+        width: 100%;
+        height: clamp(200px, 56vw, 420px);
+        min-height: 200px;
+        flex-shrink: 0;
+        overflow: hidden;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .gallery-trigger {
+        position: absolute;
+        display: block;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .gallery-trigger img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .gallery-trigger:hover img {
+        transform: none;
+    }
+}
